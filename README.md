@@ -7,6 +7,8 @@ I designed and built it end to end: market data, strategy testing, a paper-tradi
 > [!NOTE]
 > The code is private. This page explains what I built and how it works.
 
+![Market overview: how many of 100 large stocks rose through the day, with the biggest gainers and losers](images/market-pulse.png)
+
 ## The idea
 
 Most trading projects start with a strategy and look for proof. This one starts with doubt. Every strategy has its rules fixed in advance, then has to beat random entries after costs.
@@ -36,6 +38,16 @@ flowchart TB
 - **Strategy testing:** records every experiment, including the failures.
 - **Paper trading:** simulates fills, broker charges and slippage, with risk limits and a kill switch.
 - **Dashboard:** live prices, charts, research and system health in one React app.
+
+## A closer look
+
+**Where the money went:** each box is a stock, sized by the value traded and coloured by the day's move.
+
+![Map of 100 large Indian stocks grouped by sector](images/sector-map.png)
+
+**One stock in detail:** price history, indicators and key numbers, each labelled with its source and date.
+
+![Stock page with a one-year price chart and key numbers](images/stock-page.png)
 
 ## Decisions I'm proud of
 
