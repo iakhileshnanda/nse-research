@@ -16,7 +16,7 @@ My first two strategies failed that test. The platform rejected them, and it won
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TB
     A[Market data<br/>and news] --> B[Calculations<br/>plain, tested code]
     B --> C[Evidence pack<br/>every number has a source]
     C --> D[AI analysts<br/>bull, bear, risk]
